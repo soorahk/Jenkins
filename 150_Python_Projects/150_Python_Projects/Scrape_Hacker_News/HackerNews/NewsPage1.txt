@@ -1,0 +1,272 @@
+--------------------------------------------------------------------------------
+Page 1
+
+--------------------------------------------------------------------------------
+Article Number: 1
+Article Title: Could not get article title
+Source Website: https://news.ycombinator.com
+Source URL: No URL found
+Article Author: anarbadalov
+Article Score: 51 points
+Posted: 1 hour ago
+
+--------------------------------------------------------------------------------
+Article Number: Could not get article number
+Article Title: Could not get article title
+Source Website: texasmonthly.com
+Source URL: No URL found
+Article Author: rbanffy
+Article Score: 20 points
+Posted: 1 hour ago
+
+--------------------------------------------------------------------------------
+Article Number: 2
+Article Title: Could not get article title
+Source Website: https://news.ycombinator.com
+Source URL: No URL found
+Article Author: belter
+Article Score: 38 points
+Posted: 2 hours ago
+
+--------------------------------------------------------------------------------
+Article Number: Could not get article number
+Article Title: Could not get article title
+Source Website: userlandia.com
+Source URL: No URL found
+Article Author: yawboakye
+Article Score: 35 points
+Posted: 2 hours ago
+
+--------------------------------------------------------------------------------
+Article Number: 3
+Article Title: Could not get article title
+Source Website: https://news.ycombinator.com
+Source URL: No URL found
+Article Author: belter
+Article Score: 34 points
+Posted: 1 hour ago
+
+--------------------------------------------------------------------------------
+Article Number: Could not get article number
+Article Title: Could not get article title
+Source Website: arxiv.org
+Source URL: No URL found
+Article Author: lovegrenoble
+Article Score: 103 points
+Posted: 5 hours ago
+
+--------------------------------------------------------------------------------
+Article Number: 4
+Article Title: Could not get article title
+Source Website: https://news.ycombinator.com
+Source URL: No URL found
+Article Author: everybodyknows
+Article Score: 43 points
+Posted: 27 minutes ago
+
+--------------------------------------------------------------------------------
+Article Number: Could not get article number
+Article Title: Could not get article title
+Source Website: openmathbooks.org
+Source URL: No URL found
+Article Author: randycupertino
+Article Score: 16 points
+Posted: 12 minutes ago
+
+--------------------------------------------------------------------------------
+Article Number: 5
+Article Title: Could not get article title
+Source Website: https://news.ycombinator.com
+Source URL: No URL found
+Article Author: Could not get article author
+Article Score: Not Scored
+Posted: 1 hour ago
+
+--------------------------------------------------------------------------------
+Article Number: Could not get article number
+Article Title: Could not get article title
+Source Website: arxiv.org
+Source URL: No URL found
+Article Author: radulucut
+Article Score: 51 points
+Posted: 5 hours ago
+
+--------------------------------------------------------------------------------
+Article Number: 6
+Article Title: Could not get article title
+Source Website: https://news.ycombinator.com
+Source URL: No URL found
+Article Author: josephscott
+Article Score: 40 points
+Posted: 1 hour ago
+
+--------------------------------------------------------------------------------
+Article Number: Could not get article number
+Article Title: Could not get article title
+Source Website: frankforce.com
+Source URL: No URL found
+Article Author: mooreds
+Article Score: 16 points
+Posted: 2 hours ago
+
+--------------------------------------------------------------------------------
+Article Number: 7
+Article Title: Could not get article title
+Source Website: https://news.ycombinator.com
+Source URL: No URL found
+Article Author: swah
+Article Score: 33 points
+Posted: 5 hours ago
+
+--------------------------------------------------------------------------------
+Article Number: Could not get article number
+Article Title: Could not get article title
+Source Website: stripes.com
+Source URL: No URL found
+Article Author: xiaodai
+Article Score: 188 points
+Posted: 11 hours ago
+
+--------------------------------------------------------------------------------
+Article Number: 8
+Article Title: Could not get article title
+Source Website: https://news.ycombinator.com
+Source URL: No URL found
+Article Author: steezeburger
+Article Score: 67 points
+Posted: 6 hours ago
+
+--------------------------------------------------------------------------------
+Article Number: Could not get article number
+Article Title: Could not get article title
+Source Website: franknez.com
+Source URL: No URL found
+Article Author: kevthecoder
+Article Score: 39 points
+Posted: 5 hours ago
+
+--------------------------------------------------------------------------------
+Article Number: 9
+Article Title: Could not get article title
+Source Website: https://news.ycombinator.com
+Source URL: No URL found
+Article Author: worstspotgain
+Article Score: 19 points
+Posted: 5 hours ago
+
+--------------------------------------------------------------------------------
+Article Number: Could not get article number
+Article Title: Could not get article title
+Source Website: ycombinator.com
+Source URL: No URL found
+Article Author: vngzs
+Article Score: 87 points
+Posted: 12 hours ago
+
+--------------------------------------------------------------------------------
+Article Number: 10
+Article Title: Could not get article title
+Source Website: https://news.ycombinator.com
+Source URL: No URL found
+Article Author: stelmashchuk
+Article Score: 11 points
+Posted: 3 hours ago
+
+--------------------------------------------------------------------------------
+Article Number: Could not get article number
+Article Title: Could not get article title
+Source Website: github.com/radulucut
+Source URL: No URL found
+Article Author: rmason
+Article Score: 219 points
+Posted: 21 hours ago
+
+--------------------------------------------------------------------------------
+Article Number: 11
+Article Title: Could not get article title
+Source Website: https://news.ycombinator.com
+Source URL: No URL found
+Article Author: SeenNotHeard
+Article Score: 90 points
+Posted: 15 hours ago
+
+--------------------------------------------------------------------------------
+Article Number: Could not get article number
+Article Title: Could not get article title
+Source Website: futo.org
+Source URL: No URL found
+Article Author: meysamazad
+Article Score: 9 points
+Posted: 4 hours ago
+
+--------------------------------------------------------------------------------
+Article Number: 12
+Article Title: Could not get article title
+Source Website: https://news.ycombinator.com
+Source URL: No URL found
+Article Author: drapado
+Article Score: 94 points
+Posted: 6 hours ago
+
+--------------------------------------------------------------------------------
+Article Number: Could not get article number
+Article Title: Could not get article title
+Source Website: martinfowler.com
+Source URL: No URL found
+Article Author: gnabgib
+Article Score: 46 points
+Posted: 10 hours ago
+
+--------------------------------------------------------------------------------
+Article Number: 13
+Article Title: Could not get article title
+Source Website: https://news.ycombinator.com
+Source URL: No URL found
+Article Author: fidotron
+Article Score: 176 points
+Posted: 20 hours ago
+
+--------------------------------------------------------------------------------
+Article Number: Could not get article number
+Article Title: Could not get article title
+Source Website: drmaciver.substack.com
+Source URL: No URL found
+Article Author: thegeomaster
+Article Score: 14 points
+Posted: 5 hours ago
+
+--------------------------------------------------------------------------------
+Article Number: 14
+Article Title: Could not get article title
+Source Website: https://news.ycombinator.com
+Source URL: No URL found
+Article Author: bye
+Article Score: 8 points
+Posted: 1 hour ago
+
+--------------------------------------------------------------------------------
+Article Number: Could not get article number
+Article Title: Could not get article title
+Source Website: pyscript.net
+Source URL: No URL found
+Article Author: akashgoswami
+Article Score: 76 points
+Posted: 8 hours ago
+
+--------------------------------------------------------------------------------
+Article Number: 15
+Article Title: Could not get article title
+Source Website: https://news.ycombinator.com
+Source URL: No URL found
+Article Author: davikr
+Article Score: 186 points
+Posted: 19 hours ago
+
+--------------------------------------------------------------------------------
+Article Number: Could not get article number
+Article Title: Could not get article title
+Source Website: steezeburger.com
+Source URL: No URL found
+Article Author: mathgenius
+Article Score: 435 points
+Posted: 1 day ago

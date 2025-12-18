@@ -1,6 +1,8 @@
 [NStatePersistence]
 Signature=VectorStatePersistence
 [VGlobalMeasurementIndex]
-mMeasurementIndex=98
+mMeasurementIndex=99
+[VTestConfigurationConfigData]
+Automataed_tests_vt_NextTestRun=2
 [VTestExecutable]
 Automataed_tests_vt_LastReportFile=Report_Automataed_tests_vt.vtestreport
